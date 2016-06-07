@@ -1,0 +1,3 @@
+- **Service Portfolio**: Is comprised of all of the services that a large organization offers. These are broken down in a hierarchy from high level descriptions into sub-categories. Each service goes through the service pipeline. These are status at which the service is and are defined by ITIL. 
+
+- **Service Pipeline**: defined statuses for services such as proposed, defined, chartered, released, operational, retired. 
