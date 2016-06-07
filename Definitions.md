@@ -1,6 +1,6 @@
 These are in non-business terms to help understand what stuff is
 
-- **ITIL**: stands or something, don't remember what. This is kind of the recommended structure of an organization and other recommended things like the Service Portfolio, etc. It is very popular, and the standard this project should fairly tightly adhere to. 
+- **ITIL**: stands or something, don't remember what. It basically gives the recommended structure of an organization and other recommended things like the Service Portfolio, etc. It is very popular, and the standard this project should fairly tightly adhere to. 
 
 - **Gartner**: A major U.S. company that hires people to sit around and think about things and write down their ideas. They do intensive research on things like ITIL and recommend things, like how to make a Service Catalogue. Their opinion on things is a big deal. 
 
