@@ -3,7 +3,7 @@ SDM (Service Delivered M-Theory, where M's meaning is unknown, thereby, it is me
 
 
 **Core technologies used:**
-1. .NET (C#): for the entire project, in entirety, every component, every object, all .NET, all the time
+1. MS .NET (C#): for the entire project, in entirety, every component, every object, all .NET, all the time
 2. MySQL: for the data. 
 3. Entity Framework: for object-relational mapping. So that there is no writing of the SQL.
 4. Ninject: for dependency injection
