@@ -1,4 +1,5 @@
-System User Roles, each role can do the actions of the role above, but not the actions of a role below
+Each role can do the actions of the role above, but not the actions of a role below
+**System User Roles**
 
 -User 
   - can view the Service Catalogue
@@ -14,7 +15,7 @@ System User Roles, each role can do the actions of the role above, but not the a
 - Administrator 
   - can assign Service Level Coordinators
 
-System Managers/Exec type people
+**System Managers/Exec type people**
 - Service Viewer (need a better name)
  - can view the entire Service Portfolio
 - Service Owner
