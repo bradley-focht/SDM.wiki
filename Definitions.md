@@ -1,6 +1,6 @@
 These are in non-business terms to help understand what stuff is
 
-- **ITIL**: stands or something, don't remember what. It basically gives the recommended structure of an organization and other recommended things like the Service Portfolio, etc. It is very popular, and the standard this project should fairly tightly adhere to. 
+- **ITIL**: stands or something, don't remember what. It basically gives the recommended structure of an organization and other recommended things like the Service Portfolio, etc. It is very popular, and the standard this project should fairly tightly adhere to. Most of the terms below such as service, service portfolio, service catalogue, etc. all come from ITIL.
 
 - **Gartner**: A major U.S. company that hires people to sit around and think about things and write down their ideas. They do intensive research on things like ITIL and recommend things, like how to make a Service Catalogue. Their opinion on things is a big deal. 
 
@@ -14,4 +14,4 @@ These are in non-business terms to help understand what stuff is
 
 - **Service Catalogue**: Services from the Service Portfolio that are in the Released or Operational stages of the Service Portfolio show up here. This catalogue can be viewed by users. They are also put into bundles here. 
 
-**Service Option**: Ok i am bored of writing now. 
+- **Service Option**: Items that you can select when requesting something on a service request. E.g. you want to request a new computer, so the service request is the action someone is doing, so procuring a new computer, and the service option is what computer you want, such as a laptop, a desktop, or a tablet. 
